@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="AI & Quantitative Research" width="100%">
+</p>
+
 # Eduardo Fanjul Martin
 
 **Computer Engineer · Aspiring Quantitative Researcher**
