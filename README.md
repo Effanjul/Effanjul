@@ -4,11 +4,11 @@
 
 Exploring the intersection of mathematics, artificial intelligence and financial markets.
 
-Driven by curiosity, ambitious engineering and the desire to understand how complex systems works. My goal is to develop intelligent systems through quantitative research, machine learning and systematic experimentation.
+Driven by curiosity, ambitious engineering and the desire to understand how complex systems work. My goal is to develop intelligent systems through quantitative research, machine learning and systematic experimentation.
 
 ---
 
-### Research Interest
+### Research Interests
 
 - Machine Learning
 - Machine Learning for Financial Markets
@@ -29,10 +29,10 @@ Driven by curiosity, ambitious engineering and the desire to understand how comp
 
 ---
 
-### Beyond the code
+### Beyond the Code
 🚀 Space exploration enthusiast and SpaceX admirer.
 🛰️ Inspired by Elon Musk's approach to ambitious engineering.
-💍 Occasionally wandering through Middle-earth
+💍 Occasionally wandering through Middle-earth.
 
 ---
 > *"All we have to decide is what to do with the time that is given us."*
